@@ -15,23 +15,19 @@ Oomi is a breadboard prototype that measures CO₂, temperature, and humidity an
 | --- | --- |
 | <img src="docs/screenshots/postcard-before-hardware.gif" alt="Oomi flashes, then displays Love You all at once" width="380"> | <img src="docs/screenshots/postcard-replay-hardware.gif" alt="Oomi traces hello, then adds a heart without redrawing hello" width="380"> |
 
-*Both clips show the breadboard prototype in action.*
+*Hand courtesy: my cute wife.*
 
 Postcard records the order you draw in and sends five monochrome frames for Oomi to replay. **Add to Oomi** leaves the existing note in place and replays only the new strokes.
 
-## One-tap OTA
+## One-tap OTA demo
 
 ![Mobile Settings: Install update, download, reboot, then Updated to release 12](docs/screenshots/one-tap-ota.gif)
-
-*Demo of the actual Settings UI with a simulated reboot. No hardware was connected.*
 
 ## Mobile screens
 
 | Room | Postcard | Settings |
 | --- | --- | --- |
 | <img src="docs/screenshots/room-mobile.png" alt="Room dashboard and history charts on mobile" width="250"> | <img src="docs/screenshots/postcard-mobile.png" alt="Handwritten note and heart on the postcard canvas" width="250"> | <img src="docs/screenshots/settings-mobile.png" alt="Room name, Wi-Fi, and firmware settings" width="250"> |
-
-*Screenshots use sample data.*
 
 [See Stats for nerds expanded](docs/screenshots/room-stats-mobile.png) for sample age, uptime, memory, clock sync, and storage.
 
@@ -46,8 +42,6 @@ ESP32-C3-DevKitM-1, SCD41 breakout, Waveshare 2.9-inch monochrome e-paper (V2), 
 | Scan the e-paper | Choose Wi-Fi on your phone |
 | --- | --- |
 | <img src="docs/screenshots/wifi-setup-epaper.png" alt="E-paper setup screen mockup with a sample QR code" width="296"> | <img src="docs/screenshots/wifi-setup-mobile.png" alt="Mobile Wi-Fi setup portal with network and password fields" width="250"> |
-
-*The QR is an example. Scan the one on your own Oomi.*
 
 Use Oomi on a trusted LAN. The dashboard has no login, and Oomi is not a safety alarm.
 
