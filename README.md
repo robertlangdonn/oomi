@@ -17,6 +17,12 @@ Oomi is a breadboard prototype that measures CO₂, temperature, and humidity an
 
 Postcard records the order of your pen strokes and turns them into five monochrome frames. Oomi displays those frames in order. **Add to Oomi** starts from the image already on the display and replays only the new strokes.
 
+## One-tap OTA
+
+![Mobile Settings: Install update, download, reboot, then Updated to release 12](docs/screenshots/one-tap-ota.gif)
+
+*Demo of the actual Settings UI with a simulated reboot. No hardware was connected.*
+
 ## Mobile screens
 
 | Room | Postcard | Settings |
