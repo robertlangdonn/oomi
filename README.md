@@ -1,13 +1,13 @@
 # Oomi
 
-Oomi is a breadboard prototype that measures CO₂, temperature, and humidity and displays them on e-paper. It doubles as a postcard you can write from your phone.
+Oomi is an e-paper room monitor that doubles as a handwritten postcard. It's a working breadboard prototype.
 
 ## Features
 
-- **Signed Wi-Fi updates.** Tap **Install update** on your phone. Oomi downloads and verifies the firmware itself. [Release feed setup](docs/ONE-TAP-OTA.md).
-- **Handwritten postcards.** Draw on your phone and watch the strokes replay on e-paper. Add to a sent note and only the new strokes replay.
-- **Local readings and history.** Live readings, seven days of charts, window markers, and CSV export. No account or cloud backend.
-- **QR Wi-Fi setup.** Scan the code on the display and choose your network.
+- **Handwritten postcards.** Draw on your phone and watch Oomi replay your strokes.
+- **One-tap Wi-Fi updates.** Oomi downloads and verifies signed firmware from a [configured release feed](docs/ONE-TAP-OTA.md).
+- **Room readings.** CO₂, temperature, and humidity, with up to seven days of local history, window markers, and CSV export.
+- **QR Wi-Fi setup.** Scan the display and pick your network. No app or account.
 
 ## Handwriting replay
 
@@ -17,7 +17,7 @@ Oomi is a breadboard prototype that measures CO₂, temperature, and humidity an
 
 *Hand courtesy: my cute wife.*
 
-Postcard records the order you draw in and sends five monochrome frames for Oomi to replay. **Add to Oomi** leaves the existing note in place and replays only the new strokes.
+**Add to Oomi** keeps the original note on screen and replays only the new strokes.
 
 ## One-tap OTA demo
 
@@ -29,7 +29,7 @@ Postcard records the order you draw in and sends five monochrome frames for Oomi
 | --- | --- | --- |
 | <img src="docs/screenshots/room-mobile.png" alt="Room dashboard and history charts on mobile" width="250"> | <img src="docs/screenshots/postcard-mobile.png" alt="Handwritten note and heart on the postcard canvas" width="250"> | <img src="docs/screenshots/settings-mobile.png" alt="Room name, Wi-Fi, and firmware settings" width="250"> |
 
-[See Stats for nerds expanded](docs/screenshots/room-stats-mobile.png) for sample age, uptime, memory, clock sync, and storage.
+[Stats for nerds](docs/screenshots/room-stats-mobile.png) · [Try it without hardware](#preview-without-hardware)
 
 ## Hardware and setup
 
@@ -49,18 +49,13 @@ Use Oomi on a trusted LAN. The dashboard has no login, and Oomi is not a safety 
 
 ## Preview without hardware
 
-Run `python3 tools/preview_dashboard.py` and open [localhost:8765/air](http://127.0.0.1:8765/air). You can explore the UI and draw a postcard; nothing is sent to a device.
+Run `python3 tools/preview_dashboard.py` and open [localhost:8765/air](http://127.0.0.1:8765/air).
 
 ## Development
 
 - `pio run` — build firmware
 - `node --test test/*.mjs` — test the web UI logic
 
-The source build ships without Wi-Fi credentials, a release feed, or signing keys.
-
 ## Next
 
-- A USB starter image tested on a blank board.
-- A vented enclosure that keeps the sensor away from board heat.
-- More phone setup testing and a deliberate rollback test.
-- Longer local history.
+A USB starter image, a vented enclosure, and longer local history.
