@@ -13,7 +13,7 @@ Oomi is a breadboard prototype that measures CO₂, temperature, and humidity an
 
 | Before: full refresh | After: handwriting replay |
 | --- | --- |
-| <img src="docs/screenshots/postcard-before-hardware.gif" alt="Oomi flashes, then displays Love You all at once" width="380"> | <img src="docs/screenshots/postcard-replay-hardware.gif" alt="Oomi traces hello, then adds a heart without redrawing hello" width="380"> |
+| <img src="docs/screenshots/postcard-before-color.gif" alt="Oomi flashes, then displays Love You all at once" width="380"> | <img src="docs/screenshots/postcard-replay-color.gif" alt="Oomi traces hello, then adds a heart without redrawing hello" width="380"> |
 
 *Hand courtesy: my cute wife.*
 
