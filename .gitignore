@@ -1,0 +1,15 @@
+.pio/
+.venv/
+.DS_Store
+/output/
+/tmp/
+/.release-keys/
+/.codex-attachments/
+/include/oomi_config.h
+/include/oomi_release_config.h
+*.bin
+*.elf
+*.oomi
+*.csv
+*.pem
+*.key
