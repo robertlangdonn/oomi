@@ -8,13 +8,15 @@ and doubles as a handwritten postcard display.
 
 <img src="docs/screenshots/room-mobile.png" alt="Oomi mobile dashboard with CO₂, temperature, and humidity charts filled with sample data" width="360">
 
-*Dashboard preview with sample data.*
+*Room on mobile, with sample readings and **Stats for nerds** open.*
+
+[Build one](#build-one) · [Try the UI without hardware](#try-the-ui-without-hardware) · [Roadmap](#roadmap)
 
 ## What works
 
 - **Room:** live readings on e-paper and in the browser, seven-day rolling
   history, CSV export, and manual window-open/closed markers.
-- **Postcard:** draw on your phone and replay the strokes on the display.
+- **Postcard:** draw a handwritten note on your phone and replay it on the display.
   The postcard stays until you choose **Show room readings**; the sensor
   keeps logging in the background.
 - **Settings:** room name, connected Wi-Fi, and firmware updates. The prototype
@@ -25,6 +27,21 @@ and doubles as a handwritten postcard display.
 The SCD41 measures CO₂, temperature, and relative humidity, not smoke, carbon
 monoxide, or AQI. Oomi is a hobby instrument, not a safety alarm. The local
 dashboard has no login; keep it on a trusted network.
+
+## Handwritten postcards
+
+Open **Postcard**, draw a note with your finger, and tap **Send to Oomi**.
+The browser turns your strokes into five monochrome frames so the note
+appears in the order you drew it. Add a doodle afterward and **Add to Oomi**
+replays just the new strokes. Typed text works too. On **Room**, tap
+**Show room readings** when you’re ready to take the postcard off the display.
+
+## Mobile previews
+
+| Postcard | Settings |
+| --- | --- |
+| <img src="docs/screenshots/postcard-mobile.png" alt="Oomi Postcard canvas with a handwritten Stay Cozy note and a heart" width="320"> | <img src="docs/screenshots/settings-mobile.png" alt="Oomi Settings with room name, connected Wi-Fi, and firmware controls" width="320"> |
+| Sample drawing on the actual postcard canvas. | Sample room, Wi-Fi, and release status. |
 
 ## Build one
 
@@ -52,13 +69,21 @@ The firmware serves HTML, CSS, and JavaScript directly from the board. The
 core monitor works without an account or cloud backend. The
 [update guide](docs/ONE-TAP-OTA.md) describes the optional signed update setup.
 
-## Build photos
+## Try the UI without hardware
 
-| First live readings | Phone update test |
-| --- | --- |
-| ![Early Oomi build with sensor and e-paper on a workbench](docs/photos/first-readings.jpg) | ![Early Oomi update page on a phone after a local update](docs/photos/phone-update.jpg) |
+Run `python3 tools/preview_dashboard.py` and open
+`http://127.0.0.1:8765/air`. Room, Postcard, and Settings use the same
+pages embedded in the firmware, with sample API responses in place of the
+board. You can draw on the canvas, but the preview does not send postcards,
+save settings, or install firmware.
 
-## Next
+## Development checks
+
+Run `node --test test/*.mjs` for the browser logic tests and `pio run`
+for a firmware build. See [wiring](docs/WIRING.md) for the hardware and
+[firmware updates](docs/ONE-TAP-OTA.md) for the optional local feed.
+
+## Roadmap
 
 - A clean USB starter image, tested on a blank board before it goes into Releases.
 - A vented enclosure and a side-by-side check of sensor placement and heat bias.
