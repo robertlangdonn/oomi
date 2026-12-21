@@ -6,23 +6,26 @@ Oomi is a local-first room monitor. It shows CO₂, temperature, and relative
 humidity on e-paper, keeps a short history you can explore from your phone,
 and doubles as a handwritten postcard display.
 
-<img src="docs/screenshots/room-mobile.png" alt="Oomi mobile dashboard with CO₂, temperature, and humidity charts filled with sample data" width="360">
+## What makes it Oomi
 
-*Room on mobile, with sample readings and **Stats for nerds** open.*
+- **One-tap, signed OTA over Wi-Fi.** Tap **Install update** on your phone;
+  Oomi fetches and verifies the firmware itself. No USB, BOOT button, code,
+  or file picker. Tested on the prototype with a local HTTPS feed while
+  powered by a phone charger. [Set up a release feed](docs/ONE-TAP-OTA.md).
+- **Handwriting that replays on e-paper.** Draw a note on your phone and
+  watch it appear in stroke order. Add to a delivered note and only the
+  new strokes replay. [See Postcard](#handwritten-postcards).
+- **A room dashboard, without a cloud backend.** Live CO₂, temperature,
+  and humidity, seven days of on-device history, synchronized chart
+  inspection, manual window markers, and CSV export.
+- **QR Wi-Fi setup.** Scan the e-paper, choose your network, and open
+  Room in the browser. No app or account.
 
 [Build one](#build-one) · [Try the UI without hardware](#try-the-ui-without-hardware) · [Roadmap](#roadmap)
 
-## What works
+<img src="docs/screenshots/room-mobile.png" alt="Oomi mobile dashboard with CO₂, temperature, and humidity charts filled with sample data" width="360">
 
-- **Room:** live readings on e-paper and in the browser, seven-day rolling
-  history, CSV export, and manual window-open/closed markers.
-- **Postcard:** draw a handwritten note on your phone and replay it on the display.
-  The postcard stays until you choose **Show room readings**; the sensor
-  keeps logging in the background.
-- **Settings:** room name, connected Wi-Fi, and firmware updates. The prototype
-  has pulled a signed update directly from a local HTTPS feed while powered by
-  a phone charger. A fresh source build does not include a configured feed or
-  signing key.
+*Room on mobile, with sample readings and **Stats for nerds** open.*
 
 The SCD41 measures CO₂, temperature, and relative humidity, not smoke, carbon
 monoxide, or AQI. Oomi is a hobby instrument, not a safety alarm. The local
@@ -35,6 +38,15 @@ The browser turns your strokes into five monochrome frames so the note
 appears in the order you drew it. Add a doodle afterward and **Add to Oomi**
 replays just the new strokes. Typed text works too. On **Room**, tap
 **Show room readings** when you’re ready to take the postcard off the display.
+The sensor keeps logging while the postcard is displayed.
+
+## Over-the-air updates
+
+**Check → install → reconnect.** Settings shows the installed release, offers
+**Retry download** if the transfer is interrupted, and checks the installed
+version after Oomi reboots before confirming success. A fresh source build
+does not include a configured feed or signing key; the
+[update guide](docs/ONE-TAP-OTA.md) explains how to set them up locally.
 
 ## Mobile previews
 
@@ -89,4 +101,3 @@ for a firmware build. See [wiring](docs/WIRING.md) for the hardware and
 - A vented enclosure and a side-by-side check of sensor placement and heat bias.
 - First-run Wi-Fi testing across phones and a verified failed-update recovery test.
 - Longer-term history without requiring a cloud account.
-
