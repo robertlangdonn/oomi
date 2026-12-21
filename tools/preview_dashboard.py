@@ -42,6 +42,7 @@ def main():
         "/": ("text/html", embedded("src/postcard_server.cpp", "HTML")),
         "/air": ("text/html", embedded("include/air_page.h", "AIR")),
         "/update": ("text/html", embedded("src/postcard_server.cpp", "OTA")),
+        "/setup": ("text/html", embedded("src/wifi_setup.cpp", "SET")),
     }
 
     class Preview(BaseHTTPRequestHandler):
@@ -59,6 +60,7 @@ def main():
                 "/api/wifi/current": ("text/plain", "Studio Wi-Fi"),
                 "/api/release": ("text/plain", "Oomi is up to date."),
                 "/api/release/installed": ("text/plain", "11"),
+                "/setup/networks": ("application/json", '["Studio Wi-Fi","Guest Wi-Fi"]'),
             }
             if path not in routes:
                 self.send_error(404)
