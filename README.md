@@ -6,7 +6,9 @@ Oomi is a local-first room monitor. It shows CO₂, temperature, and relative
 humidity on e-paper, keeps a short history you can explore from your phone,
 and doubles as a handwritten postcard display.
 
-![Oomi on a breadboard, showing a CO₂ reading on its e-paper display](docs/photos/breadboard.jpg)
+<img src="docs/screenshots/room-mobile.png" alt="Oomi mobile dashboard with CO₂, temperature, and humidity charts filled with sample data" width="360">
+
+*Dashboard preview with sample data.*
 
 ## What works
 
@@ -25,6 +27,8 @@ monoxide, or AQI. Oomi is a hobby instrument, not a safety alarm. The local
 dashboard has no login; keep it on a trusted network.
 
 ## Build one
+
+![Oomi on a breadboard, showing a CO₂ reading on its e-paper display](docs/photos/breadboard.jpg)
 
 You’ll need an **ESP32-C3-DevKitM-1**, an **SCD41 breakout**, a **Waveshare
 2.9-inch monochrome e-paper module (V2, 296×128)**, a breadboard, jumpers, and
